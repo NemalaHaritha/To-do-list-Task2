@@ -1,0 +1,37 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Task 2 Final</title>
+    <link rel="stylesheet" href="style2.css">
+</head>
+<body>
+
+<div class="main">
+
+    <!-- Left Side: Contact Form -->
+    <div class="contact-box">
+        <h2>Contact Info</h2>
+
+        <input type="text" id="name" placeholder="Enter Name">
+        <input type="email" id="email" placeholder="Enter Email">
+        <input type="password" id="password" placeholder="Enter Password">
+
+        <button onclick="submitForm()">Submit</button>
+    </div>
+
+    <!-- Right Side: To Do List -->
+    <div class="todo-box">
+        <h2>🌸 My To Do List</h2>
+
+        <input type="text" id="taskInput" placeholder="Enter task">
+        <button onclick="addTask()">Add</button>
+
+        <ul id="taskList"></ul>
+    </div>
+
+</div>
+
+<script src="script2.js"></script>
+</body>
+</html>
